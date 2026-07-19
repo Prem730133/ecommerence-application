@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/products-data.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/product.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2>🛒 Online Shopping</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Product Details -->
+    <section class="product-details">
+
+        <!-- Product Image -->
+        <div class="product-image">
+            <img src="images/product-images/iphone.jpg" alt="iPhone 15">
+        </div>
+
+        <!-- Product Information -->
+        <div class="product-info">
+
+            <h1>Apple iPhone 15</h1>
+
+            <h2>₹79,999</h2>
+
+            <p>
+                The Apple iPhone 15 features a powerful A16 Bionic chip,
+                6.1-inch Super Retina XDR display, advanced dual-camera
+                system, and all-day battery life.
+            </p>
+
+            <p><strong>Category:</strong> Electronics</p>
+
+            <p><strong>Brand:</strong> Apple</p>
+
+            <p><strong>Availability:</strong> In Stock</p>
+
+            <label for="quantity"><strong>Quantity:</strong></label>
+
+            <input
+                type="number"
+                id="quantity"
+                value="1"
+                min="1"
+            >
+
+            <br><br>
+
+            <button>Add to Cart</button>
+
+            <button>Buy Now</button>
+
+        </div>
+
+    </section>
+
+    <!-- Product Specifications -->
+    <section class="product-specifications">
+
+        <h2>Specifications</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Display</th>
+                <td>6.1-inch Super Retina XDR</td>
+            </tr>
+
+            <tr>
+                <th>Processor</th>
+                <td>A16 Bionic Chip</td>
+            </tr>
+
+            <tr>
+                <th>Storage</th>
+                <td>128 GB</td>
+            </tr>
+
+            <tr>
+                <th>RAM</th>
+                <td>6 GB</td>
+            </tr>
+
+            <tr>
+                <th>Camera</th>
+                <td>48 MP + 12 MP</td>
+            </tr>
+
+            <tr>
+                <th>Battery</th>
+                <td>3349 mAh</td>
+            </tr>
+
+            <tr>
+                <th>Operating System</th>
+                <td>iOS</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+
+        <h2>Related Products</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/product-images/sony-headphones.jpg" alt="Headphones">
+                <h3>Sony Headphones</h3>
+                <p>₹5,999</p>
+                <a href="product.html">
+                    <button>View</button>
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product-images/apple-watch.jpg" alt="Watch">
+                <h3>Apple Watch</h3>
+                <p>₹42,999</p>
+                <a href="product.html">
+                    <button>View</button>
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product-images/jbl-speaker.jpg" alt="Speaker">
+                <h3>JBL Speaker</h3>
+                <p>₹3,499</p>
+                <a href="product.html">
+                    <button>View</button>
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product-images/logitech-mouse.jpg" alt="Mouse">
+                <h3>Logitech Mouse</h3>
+                <p>₹799</p>
+                <a href="product.html">
+                    <button>View</button>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            <a href="#">About Us</a> |
+            <a href="#">Contact</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+
+        <p>© 2026 Online Shopping Application. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

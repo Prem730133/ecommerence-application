@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/products-data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2>🛒 Online Shopping</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html" class="active">Orders</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Orders Section -->
+    <section class="orders-container">
+
+        <h1>My Orders</h1>
+        <p>View all your previous orders.</p>
+
+        <!-- Order 1 -->
+        <div class="order-card">
+
+            <div class="order-header">
+                <h3>Order #1001</h3>
+                <span class="status delivered">Delivered</span>
+            </div>
+
+            <p><strong>Order Date:</strong> 17 July 2026</p>
+
+            <table class="order-table">
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Apple iPhone 15</td>
+                    <td>1</td>
+                    <td>₹79,999</td>
+                </tr>
+
+                <tr>
+                    <td>Sony Headphones</td>
+                    <td>1</td>
+                    <td>₹5,999</td>
+                </tr>
+            </table>
+
+            <h3>Total Amount : ₹85,998</h3>
+
+        </div>
+
+        <!-- Order 2 -->
+        <div class="order-card">
+
+            <div class="order-header">
+                <h3>Order #1002</h3>
+                <span class="status shipped">Shipped</span>
+            </div>
+
+            <p><strong>Order Date:</strong> 10 July 2026</p>
+
+            <table class="order-table">
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Nike Shoes</td>
+                    <td>2</td>
+                    <td>₹9,998</td>
+                </tr>
+
+                <tr>
+                    <td>Logitech Mouse</td>
+                    <td>1</td>
+                    <td>₹799</td>
+                </tr>
+            </table>
+
+            <h3>Total Amount : ₹10,797</h3>
+
+        </div>
+
+        <!-- Order 3 -->
+        <div class="order-card">
+
+            <div class="order-header">
+                <h3>Order #1003</h3>
+                <span class="status processing">Processing</span>
+            </div>
+
+            <p><strong>Order Date:</strong> 05 July 2026</p>
+
+            <table class="order-table">
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Apple Watch</td>
+                    <td>1</td>
+                    <td>₹42,999</td>
+                </tr>
+            </table>
+
+            <h3>Total Amount : ₹42,999</h3>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            <a href="#">About Us</a> |
+            <a href="#">Contact Us</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+
+        <p>&copy; 2026 Online Shopping Application. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

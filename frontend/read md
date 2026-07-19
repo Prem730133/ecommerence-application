@@ -1,0 +1,256 @@
+# 🛒 Online Shopping Application
+
+A Full Stack **Online Shopping Application** built using **HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, and JWT Authentication**.
+
+---
+
+## 📌 Features
+
+### User
+- User Registration
+- User Login
+- JWT Authentication
+- User Profile
+- Logout
+
+### Products
+- View All Products
+- View Product Details
+- Search Products
+- Category Filter
+
+### Shopping Cart
+- Add to Cart
+- Update Quantity
+- Remove Product
+- Clear Cart
+
+### Orders
+- Checkout
+- Place Order
+- View Order History
+- Update Order Status
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- Mongoose
+
+### Authentication
+- JWT (JSON Web Token)
+- bcryptjs
+
+---
+
+## 📂 Project Structure
+
+```
+online-shopping-app/
+
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── package.json
+│   ├── server.js
+│   └── .env
+│
+├── frontend/
+│   ├── css/
+│   ├── images/
+│   ├── js/
+│   ├── index.html
+│   ├── products.html
+│   ├── product.html
+│   ├── cart.html
+│   ├── checkout.html
+│   ├── login.html
+│   ├── register.html
+│   └── orders.html
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/online-shopping-app.git
+```
+
+### Navigate to Backend
+
+```bash
+cd online-shopping-app/backend
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Create `.env`
+
+```env
+PORT=3000
+MONGO_URI=mongodb://127.0.0.1:27017/online-shopping-db
+JWT_SECRET=onlineShoppingSecretKey123
+JWT_EXPIRES_IN=7d
+```
+
+### Run the Application
+
+Development Mode
+
+```bash
+npm run dev
+```
+
+Production Mode
+
+```bash
+npm start
+```
+
+---
+
+## 🌐 API Endpoints
+
+### Authentication
+
+| Method | Endpoint |
+|--------|----------|
+| POST | `/api/auth/register` |
+| POST | `/api/auth/login` |
+| GET | `/api/auth/profile` |
+
+### Products
+
+| Method | Endpoint |
+|--------|----------|
+| GET | `/api/products` |
+| GET | `/api/products/:id` |
+| POST | `/api/products` |
+| PUT | `/api/products/:id` |
+| DELETE | `/api/products/:id` |
+
+### Cart
+
+| Method | Endpoint |
+|--------|----------|
+| GET | `/api/cart` |
+| POST | `/api/cart/add` |
+| PUT | `/api/cart/update/:productId` |
+| DELETE | `/api/cart/remove/:productId` |
+| DELETE | `/api/cart/clear` |
+
+### Orders
+
+| Method | Endpoint |
+|--------|----------|
+| POST | `/api/orders` |
+| GET | `/api/orders` |
+| GET | `/api/orders/:id` |
+| PUT | `/api/orders/:id` |
+| DELETE | `/api/orders/:id` |
+
+---
+
+## 🛍️ Sample Products
+
+- Apple iPhone 15
+- Samsung Galaxy S24
+- HP Laptop
+- Dell Laptop
+- Sony Headphones
+- JBL Bluetooth Speaker
+- Apple Watch
+- Nike Shoes
+- Adidas Shoes
+- Puma T-Shirt
+- Boat Earbuds
+- Logitech Mouse
+
+---
+
+## 🔄 Application Workflow
+
+```
+Register
+      │
+      ▼
+Login
+      │
+      ▼
+Browse Products
+      │
+      ▼
+View Product Details
+      │
+      ▼
+Add to Cart
+      │
+      ▼
+Shopping Cart
+      │
+      ▼
+Checkout
+      │
+      ▼
+Place Order
+      │
+      ▼
+Order History
+```
+
+---
+
+## 🚀 Future Enhancements
+
+- Wishlist
+- Product Reviews & Ratings
+- Online Payment Gateway (Stripe/Razorpay)
+- Admin Dashboard
+- Product Image Upload
+- Inventory Management
+- Email Notifications
+- User Address Management
+
+---
+
+## 👨‍💻 Developer
+
+**Project:** Online Shopping Application
+
+**Frontend:** HTML, CSS, JavaScript
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB
+
+**Authentication:** JWT & bcryptjs
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
+You are free to modify and extend it.

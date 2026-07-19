@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/products-data.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2>🛒 Online Shopping</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-container">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-content">
+
+            <!-- Shipping Address -->
+            <div class="shipping-address">
+
+                <h2>Shipping Address</h2>
+
+                <form id="checkoutForm">
+
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+                    <label>Address</label>
+                    <textarea id="address" rows="4" placeholder="Enter your address" required></textarea>
+
+                    <label>City</label>
+                    <input type="text" id="city" placeholder="Enter city" required>
+
+                    <label>State</label>
+                    <input type="text" id="state" placeholder="Enter state" required>
+
+                    <label>PIN Code</label>
+                    <input type="text" id="pinCode" placeholder="Enter PIN code" required>
+
+                </form>
+
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <table>
+
+                    <tr>
+                        <td>Apple iPhone 15</td>
+                        <td>₹79,999</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sony Headphones</td>
+                        <td>₹5,999</td>
+                    </tr>
+
+                    <tr>
+                        <td>Delivery Charges</td>
+                        <td>FREE</td>
+                    </tr>
+
+                    <tr>
+                        <th>Total</th>
+                        <th>₹85,998</th>
+                    </tr>
+
+                </table>
+
+                <h3>Payment Method</h3>
+
+                <label>
+                    <input type="radio" name="payment" checked>
+                    Cash on Delivery
+                </label>
+
+                <br>
+
+                <label>
+                    <input type="radio" name="payment">
+                    Credit / Debit Card
+                </label>
+
+                <br>
+
+                <label>
+                    <input type="radio" name="payment">
+                    UPI
+                </label>
+
+                <br><br>
+
+                <button type="submit" form="checkoutForm">
+                    Place Order
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            <a href="#">About Us</a> |
+            <a href="#">Contact Us</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+
+        <p>© 2026 Online Shopping Application. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

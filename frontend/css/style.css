@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Global Styles
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s ease;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-family: inherit;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ==========================
+   Header
+========================= */
+
+header {
+    background: #0f172a;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.logo h2 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    align-items: center;
+}
+
+nav ul li a {
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #38bdf8;
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(circle at top right, #1e293b, #0f172a);
+    color: white;
+    border-bottom: 1px solid #334155;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    margin: 20px 0 30px;
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+.hero button {
+    padding: 14px 36px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.3);
+}
+
+.hero button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -3px rgba(56, 189, 248, 0.4);
+}
+
+/* ==========================
+   Sections
+========================== */
+
+section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+section h1,
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 30px;
+}
+
+/* ==========================
+   Product Cards
+========================== */
+
+.product-container,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    border: 1px solid #f1f5f9;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    border-color: #e2e8f0;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.product-card button {
+    background: #0d6efd;
+    color: white;
+    padding: 10px 18px;
+    margin: 8px 5px;
+}
+
+.product-card button:hover {
+    background: #084298;
+}
+
+/* ==========================
+   Categories
+========================== */
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   Why Choose Us
+========================== */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* ==========================
+   Product Details
+========================== */
+
+.product-details {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-info h1 {
+    margin-bottom: 10px;
+}
+
+.product-info h2 {
+    color: green;
+    margin-bottom: 20px;
+}
+
+.product-info input {
+    width: 70px;
+    padding: 8px;
+}
+
+.product-info button {
+    background: #0d6efd;
+    color: white;
+    padding: 12px 20px;
+    margin-right: 10px;
+}
+
+/* ==========================
+   Tables
+========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background: #0d6efd;
+    color: white;
+}
+
+/* ==========================
+   Cart
+========================== */
+
+.cart-summary {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cart-summary button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: green;
+    color: white;
+}
+
+/* ==========================
+   Checkout
+========================== */
+
+.checkout-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.shipping-address,
+.order-summary {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.shipping-address input,
+.shipping-address textarea,
+.shipping-address select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+}
+
+.order-summary button {
+    width: 100%;
+    padding: 12px;
+    background: green;
+    color: white;
+}
+
+/* ==========================
+   Login/Register
+========================== */
+
+.login-container,
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.login-box,
+.register-box {
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.2);
+}
+
+.login-box h1,
+.register-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-box input,
+.register-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.login-box button,
+.register-box button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    font-size: 16px;
+}
+
+.login-box button:hover,
+.register-box button:hover {
+    background: #084298;
+}
+
+.login-links,
+.register-links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ==========================
+   Orders
+========================== */
+
+.order-card {
+    background: white;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+.delivered {
+    background: green;
+}
+
+.shipped {
+    background: orange;
+}
+
+.processing {
+    background: #0d6efd;
+}
+
+/* ==========================
+   Newsletter
+========================== */
+
+.newsletter {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.newsletter input {
+    width: 300px;
+    max-width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    background: #0d6efd;
+    color: white;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer {
+    margin-top: 40px;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #ffc107;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .product-details,
+    .checkout-content {
+        flex-direction: column;
+    }
+}
